@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let arr = [4230,4231,4232,4233,4234,4235,4236,4237,4238,4239,4240]
+        let flag = false
+        let num1 = prompt('Enter Rollnum b/w \n"4230 to 4240"')
+        if(num1 == ""){
+            alert("Please add Rollnumber")
+        }
+        else{
+            for(let i = 0; i < arr.length; i++){
+            if(num1 == arr[i]){
+            flag = true
+                break
+            }            
+        }
+            if(flag){
+                alert(num1 + " is Present")               
+            }
+            else{
+                alert(num1 + " is Absent")
+            }
+        }
+        
+        
+    </script>
+</body>
+</html>
